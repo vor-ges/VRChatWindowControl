@@ -1,0 +1,81 @@
+# VRChat Window Control
+
+A lightweight Windows application that automatically resizes and minimizes the VRChat desktop window when SteamVR is running.
+
+[日本語](README.ja.md)
+
+## Overview
+
+VRChat Window Control monitors SteamVR and detects the VRChat desktop window.
+
+When SteamVR starts, the application resizes the VRChat window to the configured dimensions and minimizes it automatically.
+
+The application runs in the Windows system tray.
+
+## Features
+
+- **Automatic Detection** — Monitors SteamVR and detects the VRChat window.
+- **Window Management** — Resizes and minimizes the VRChat window automatically.
+- **Configurable Window Size** — Customize the window width and height.
+- **System Tray Operation** — Runs in the background.
+- **Pause / Resume** — Temporarily suspends or resumes monitoring.
+- **Multilingual Interface** — Supports English, Japanese, German, Korean, Simplified Chinese, Traditional Chinese, and Turkish.
+
+## Requirements
+
+- Windows 10 / 11
+- x64 architecture
+
+## Installation
+
+Download and run the latest installer from [GitHub Releases](https://github.com/vor-ges/VRChatWindowControl/releases).
+
+The installer allows you to configure startup behavior and optional shortcuts.
+
+## Usage
+
+1. Launch VRChat Window Control.
+2. The application runs in the system tray.
+3. Start SteamVR and launch VRChat.
+4. The VRChat window will be resized and minimized automatically.
+
+Right-click the system tray icon to access the following options:
+
+- **Settings** — Configure window dimensions and interface language.
+- **Pause** — Temporarily stops monitoring.
+- **Resume** — Restarts monitoring.
+- **Exit** — Closes the application.
+
+## Notes
+
+- VRChat Window Control only operates when SteamVR is running.
+- The application checks for the VRChat window for up to 120 seconds after SteamVR starts.
+- Window dimensions are saved in `%APPDATA%\VRChatWindowControl`.
+- Closing the settings window does not exit the application.
+
+## Development
+
+- Language: C#
+- Framework: .NET 10
+- UI: Windows Forms
+- Target OS: Windows 10 / 11
+- Installer: Inno Setup
+
+## Version
+
+`1.2.0`
+
+## Author
+
+- [vor-ges](https://github.com/vor-ges)
+- [nur-ieren](https://github.com/nur-ieren)
+
+## Copyright
+
+Copyright © 2026 vor_ges and nur_ieren.
+
+All rights reserved.
+
+No part of this project, including its source code, design, text, images, or other content, may be reproduced, modified, distributed, or used without prior written permission from the copyright holders.
+
+This project is not licensed for reuse.
